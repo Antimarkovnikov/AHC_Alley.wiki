@@ -17,12 +17,12 @@ One of the shops on the row has a charming collection of maps of various exotic 
 
 <hr width="25%">
 The investigators must decide:<br>
-<ul><li>Enter The Little Bookshop (reformatted campaign guides),
+<ul><li>Enter The Little Bookshop (reformatted campaign guides),<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/">Go to page 38.</a>
-<li>Christiansen Toy Store (Lego investigators),
+<li>Christiansen Toy Store (Lego investigators),<br>
 &emsp;Go to page 32.
-<li>Lawyers Office (reference cards),
+<li>Lawyers Office (reference cards),<br>
 &emsp;Go to page 28.
-<li>Vela Cartography (location cards),
+<li>Vela Cartography (location cards),<br>
 &emsp;Go to page 22.
 </ul>
