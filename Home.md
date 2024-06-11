@@ -15,7 +15,7 @@ Next there's a Lawyer's Office. The sign on the door says Newman, Zwirn, and Fre
 <h2>VELA & PARTNERS CARTOGRAPHY (Location Maps and Supply Cards)</h2>
 One of the shops on the row has a charming collection of maps of various exotic locations. Larger than what you had in your travel guide. But still portable enough to fit in your pack along with your supplies. Speaking of which, there's a small room in back advertising everything you might need to go on an expedition to the Jungle.
 
-<h2>WESTMACOTT FINE ARTS (Out of Play Area Cards and Maps)</h2>
+<h2>WESTMACOTT FINE ARTS ETC. (Out of Play Area Cards and Other Trinkets)</h2>
 In a store connected to Vela & Partners sits a little art studio. Smaller prints of the artwork that hangs on the walls can be found beneath each painting.  When you pick one up you notice it's about the same size as the Location guides. Perhaps they use the same printer for their wares?  You also notice several trinkets that don't seem to fit in the other stores of the alley.
 
 <hr width="25%">
@@ -29,5 +29,5 @@ The investigators must decide:<br>
 <li>Vela Cartography (location cards),<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_Alley/wiki/VELA-&-PARTNERS-CARTOGRAPHY">Go to page 22.</a>
 <li>Westmacott Fine Arts (out of play area cars & misc.),<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_Alley/wiki/WESTMACOTT-FINE-ARTS">Go to page 20.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_Alley/wiki/WESTMACOTT-FINE-ARTS-ETC">Go to page 20.</a>
 </ul>
