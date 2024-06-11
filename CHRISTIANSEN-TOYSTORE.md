@@ -57,7 +57,7 @@
 
 <h2>07 The Innsmouth Conspiracy</h2>
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Sister-Mary.png">
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Amanda-Sharp.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Amanda-Sharpe.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Trish-Scarborough.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Dexter-Drake.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Silas-Marsh.png">
@@ -66,7 +66,7 @@
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Nathaniel-Cho.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Harvey-Walters.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Winifred-Habbamock.png">
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Jacquline-Fine.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Jacqueline-Fine.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Stella-Clark.png">
 
 <h2>08 Edge of the Earth</h2>
@@ -87,8 +87,8 @@
 <h2>10 The Feast of Hemlock Vale</h2>
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Wilson-Richards.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Kate-Winthrop.png">
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Alessandra-Zori.png">
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Kohaku-Narukami.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Alessandra-Zorzi.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Kōhaku-Narukami.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Hank-Samson.png">
 
 <h2>Other Investigators</h2>
@@ -99,7 +99,7 @@
 
 <h2>Unreleased Investigators</h2>
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Agatha-Crane.png">
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Michael-McGlenn.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Michael-McGlen.png">
 
 <h2>Keeper Enemies</h2>
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Maxine-Newman.png">
@@ -108,8 +108,13 @@
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Jeremy-Zwirn-Evil.png">
 
 <h2>Brickbuilt Weapons</h2>
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Chainsaw.jpg
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Chainsaw.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Chainsaw-Card.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Holy-Spear.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Holy-Spear-Card.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Runic-Axe.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Runic-Axe-Card.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Sledgehammer.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Sledgehammer-Card.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-The-Tattered-Cloak.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-The-Tattered-Cloak-Card.png">
