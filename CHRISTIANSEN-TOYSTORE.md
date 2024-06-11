@@ -55,15 +55,60 @@
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Luke-Robinson.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Patrice-Hathaway.png">
 
-<h2>Campaign</h2>
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/
+<h2>07 The Innsmouth Conspiracy</h2>
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Sister-Mary.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Amanda-Sharp.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Trish-Scarborough.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Dexter-Drake.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Silas-Marsh.png">
 
-<h2>Campaign</h2>
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/
+<h2>Investigator Starer Decks</h2>
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Nathaniel-Cho.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Harvey-Walters.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Winifred-Habbamock.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Jacquline-Fine.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Stella-Clark.png">
+
+<h2>08 Edge of the Earth</h2>
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Daniela-Reyes.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Norman-Withers.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Monterey-Jack.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Lily-Chen.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Bob-Jenkins.png">
+
+<h2>09 The Scarlet Keys</h2>
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Carson-Sinclair.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Vincent-Lee.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Kymani-Jones.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Amina-Zidane.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Darrell-Simmons.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Charlie-Kane.png">
+
+<h2>10 The Feast of Hemlock Vale</h2>
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Wilson-Richards.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Kate-Winthrop.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Alessandra-Zori.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Kohaku-Narukami.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Hank-Samson.png">
+
+<h2>Other Investigators</h2>
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Subject-5U-21.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Subject-8L-08.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Gloria-Goldberg-Alt.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Norman-Withers-Alt.png">
+
+<h2>Unreleased Investigators</h2>
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Agatha-Crane.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Michael-McGlenn.png">
+
+<h2>Keeper Enemies</h2>
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Maxine-Newman.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Maxine-Newman-Evil.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Jeremy-Zwirn.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Jeremy-Zwirn-Evil.png">
+
+<h2>Brickbuilt Weapons</h2>
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Chainsaw.jpg
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/
