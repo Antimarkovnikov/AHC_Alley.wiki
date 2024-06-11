@@ -8,3 +8,5 @@ Lego Investigators<p>
 Rules Reference Cards<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_Alley/wiki/VELA-&-PARTNERS-CARTOGRAPHY">VELA & PARTNERS CARTOGRAPHY</a></b><br>
 Location Maps & Supply Cards<p>
+<b><a href="https://github.com/Antimarkovnikov/AHC_Alley/wiki/WESTMACOTT-FINE-ARTS-ETC">WESTMACOTT FINE ARTS ETC.</a></b><br>
+Out of Play Area Cards and others<p>
