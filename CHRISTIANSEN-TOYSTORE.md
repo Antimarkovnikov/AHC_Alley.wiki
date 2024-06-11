@@ -1,4 +1,4 @@
-...from Page 8.<p>
+...from Page 8 (Lego investigators).<p>
 
 &emsp;&emsp;&emsp;As you enter the store a Danish man comes up to you and asks you a question in Danish.  Not knowing Danish you smile and nod as he tries to explain how to make and buy the small toy models.  You come away enjoying what they look like but knowing nothing else.
 
