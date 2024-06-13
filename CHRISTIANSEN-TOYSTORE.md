@@ -109,15 +109,15 @@
 
 <h2>Brickbuilt Weapons</h2>
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Chainsaw.png">
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Chainsaw-Card.png">
+<img height=160 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Chainsaw-Card.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Holy-Spear.png">
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Holy-Spear-Card.png">
+<img height=160 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Holy-Spear-Card.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Runic-Axe.png">
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Runic-Axe-Card.png">
+<img height=160 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Runic-Axe-Card.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Sledgehammer.png">
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Sledgehammer-Card.png">
+<img height=160 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Sledgehammer-Card.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-The-Tattered-Cloak.png">
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-The-Tattered-Cloak-Card.png">
+<img height=160 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-The-Tattered-Cloak-Card.png">
 
 <hr width="25%">
 The investigators must decide:<br>
