@@ -118,3 +118,9 @@
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Sledgehammer-Card.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-The-Tattered-Cloak.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-The-Tattered-Cloak-Card.png">
+
+<hr width="25%">
+The investigators must decide:<br>
+<li>Leave the store and return to the dark alley you just came from,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC/wiki">Return to the Dark Alley.</a>
+</ul>
