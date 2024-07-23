@@ -122,5 +122,5 @@
 <hr width="25%">
 The investigators must decide:<br>
 <li>Leave the store and return to the dark alley you just came from,<br>
-&emsp;&emsp;&emsp;<a href="https://github.com/Antimarkovnikov/AHC_Alley/wiki">Return to the Dark Alley.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_Alley/wiki">Return to the Dark Alley.</a>
 </ul>
