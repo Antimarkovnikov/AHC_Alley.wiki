@@ -1,6 +1,8 @@
 ...from Page 8 (Lego investigators).<p>
 
-&emsp;&emsp;&emsp;As you enter the store a Danish man comes up to you and asks you a question in Danish.  Not knowing Danish you smile and nod as he tries to explain how to make and buy the small toy models.  You come away enjoying what they look like but knowing nothing else.
+&emsp;&emsp;&emsp;As you enter the store a Danish man comes up to you and asks you a question in Danish.  Not knowing Danish you smile and nod as he tries to explain how to make and buy the small toy models.  You come away enjoying what they look like but knowing nothing else.<p>
+
+The directions to purchse the legos you need to make these specific minifigs are <a href="https://docs.google.com/spreadsheets/d/1b3WmmFZADRh_9jB5H9NGvERri_Nb48kZEMmMHD5g8zE/edit?gid=1473095325#gid=1473095325">avaliable here.</a>
 
 <h2>01 Night of the Zealot</h2>
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Roland-Banks.png">
