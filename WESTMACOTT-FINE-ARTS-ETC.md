@@ -15,8 +15,6 @@ The Innsmouth Conspiracy - The Pit of Despair - The Depths<br>
 The Feast of Hemlock Vale - The Twisted Hollow - The Pursuit Area
 </details>
 
-<H2>Other Artwork</H2>
-You walk to the front and peruse the binder of artwork at the front of the store. <a href="https://drive.google.com/drive/folders/1GtQwiW7An7XJv7RxK35ZhfYkA6PT2Drv">The binder contains a collection of artwork from Arkham Horror the Card Game.</a>
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>Leave the store and return to the dark alley you just came from,<br>
