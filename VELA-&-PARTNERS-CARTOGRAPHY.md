@@ -37,6 +37,6 @@ There are two ways to print these.  Either as a part of a large card order and t
 
 <hr width="25%">
 The investigators must decide:<br>
-<li>Leave the store and return to the dark alley you just came from,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_Alley/wiki">Return to the Dark Alley.</a>
+<ul><li>Leave the store and return to the dark alley you just came from,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_Alley/wiki">Go to page 8.</a>
 </ul>
