@@ -20,5 +20,5 @@ You walk to the front and peruse the binder of artwork at the front of the store
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>Leave the store and return to the dark alley you just came from,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_Alley/wiki">Return to the Dark Alley.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_Alley/wiki">Return to page 6.</a>
 </ul>
