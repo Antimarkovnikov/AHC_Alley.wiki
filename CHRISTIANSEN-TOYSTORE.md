@@ -2,7 +2,7 @@
 
 &emsp;&emsp;&emsp;As you enter the store a Danish man comes up to you and asks you a question in Danish.  Not knowing Danish you smile and nod as he tries to explain how to make and buy the small toy models.  You come away enjoying what they look like but knowing nothing else.<p>
 
-The directions to purchse the legos you need to make these specific minifigs are <a href="https://docs.google.com/spreadsheets/d/1b3WmmFZADRh_9jB5H9NGvERri_Nb48kZEMmMHD5g8zE/edit?gid=1473095325#gid=1473095325">avaliable here.</a>
+The directions to purchse the legos you need to make these specific minifigs are <a href="https://docs.google.com/spreadsheets/d/1b3WmmFZADRh_9jB5H9NGvERri_Nb48kZEMmMHD5g8zE/edit?gid=1473095325#gid=1473095325">avaliable here.</a> They're most easily purchased from Bricklink.
 
 <h2>01 Night of the Zealot</h2>
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Roland-Banks.png">
@@ -111,18 +111,13 @@ The directions to purchse the legos you need to make these specific minifigs are
 
 <h2>Brickbuilt Weapons</h2>
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Chainsaw.png">
-<img height=160 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Chainsaw-Card.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Holy-Spear.png">
-<img height=160 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Holy-Spear-Card.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Runic-Axe.png">
-<img height=160 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Runic-Axe-Card.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Sledgehammer.png">
-<img height=160 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-Sledgehammer-Card.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-The-Tattered-Cloak.png">
-<img height=160 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Brick%20Built%20Weapons/BB-The-Tattered-Cloak-Card.png">
 
 <hr width="25%">
 The investigators must decide:<br>
-<li>Leave the store and return to the dark alley you just came from,<br>
+<ul><li>Leave the store and return to the dark alley you just came from,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_Alley/wiki">Return to the Dark Alley.</a>
 </ul>
