@@ -7,8 +7,8 @@
 <img width=250 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Reference%20Cards/03%20Skill%20A.png">
 <img width=250 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Reference%20Cards/04%20Skill%20B.png">
 <h2>Initiation Sequence and Other Rules</h2>
-<img width=250 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Reference%20Cards/03%20Skill%20A.png">
-<img width=250 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Reference%20Cards/04%20Skill%20B.png">
+<img width=250 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Reference%20Cards/05%20Initiation%20A.png">
+<img width=250 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Reference%20Cards/06%20Initiation%20B.png">
 
 <hr width="25%">
 The investigators must decide:<br><ul>
