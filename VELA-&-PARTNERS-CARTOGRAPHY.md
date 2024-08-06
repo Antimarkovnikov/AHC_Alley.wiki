@@ -34,6 +34,7 @@ There are two ways to print these.  Either as a part of a large card order and t
 1x Key of Eztli, Mysterious Scepter, Sticky Goop
 </details>
 </details>
+Additionally there are a few other supply cards that came with the Monterey Jack Challenge Scenario.  You only need one of each of these.  And if you want to pad out extra space in an order there are three micro cards for the three cats from the Dreamlands.
 
 <hr width="25%">
 The investigators must decide:<br>
