@@ -15,6 +15,11 @@ The Innsmouth Conspiracy - The Pit of Despair - The Depths<br>
 The Feast of Hemlock Vale - The Twisted Hollow - The Pursuit Area
 </details>
 
+<h2></h2>
+&emsp;&emsp;&emsp;These beautiful art pieces were illustrated by Francesca Baerald and are sized for printing on [a double sided playmat that can be printed here](https://custom-playmat.shop/shop/1-player-doublesided-custom-playmat/). The playmat was designed by Hauke with input from Antimarkovnikov.<p>
+<a href="https://github.com/Antimarkovnikov/AHC_Alley/tree/main/Playmats">
+<img width="50%" src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Playmats/FHV_1_Small.png">
+<img width="50%" src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Playmats/FHV_2_Small.png"></a>
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>Leave the store and return to the dark alley you just came from,<br>
