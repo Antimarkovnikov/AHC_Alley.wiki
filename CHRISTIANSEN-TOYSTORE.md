@@ -93,15 +93,19 @@ The directions to purchse the legos you need to make these specific minifigs are
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Kōhaku-Narukami.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Hank-Samson.png">
 
+<h2>11 The Drowned City</h2>
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Agatha-Crane.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Agatha-Crane.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Agatha-Crane.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Michael-McGlen.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Michael-McGlen.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Michael-McGlen.png">
+
 <h2>Other Investigators</h2>
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Subject-5U-21.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Subject-8L-08.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Gloria-Goldberg-Alt.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Norman-Withers-Alt.png">
-
-<h2>Unreleased Investigators</h2>
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Agatha-Crane.png">
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Michael-McGlen.png">
 
 <h2>Keeper Enemies</h2>
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Maxine-Newman.png">
