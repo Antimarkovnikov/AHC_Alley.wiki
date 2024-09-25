@@ -8,14 +8,15 @@
 <a href="https://github.com/Antimarkovnikov/AHC_Alley/tree/main/Large%20Cards/Maps"><Img width=500 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Website%20Assets/LargeFan.png"></a>
 <details> 
 <summary><b>List of the maps and their respective campaigns.</b></summary>
-The Dunwich Legacy - Lost in Time and Space
-The Dunwich Legacy - Return to Lost in Time and Space
-The Forgotten Age - The Jungle
-The Forgotten Age - Eztli
-The Forgotten Age - Return to Eztli
-The Forgotten Age - K'n-yan
-The Forgotten Age - Yoth
-Guardians of the Abyss - Egypt
+The Dunwich Legacy - Lost in Time and Space<br>
+The Dunwich Legacy - Return to Lost in Time and Space<br>
+The Forgotten Age - The Jungle<br>
+The Forgotten Age - Eztli<br>
+The Forgotten Age - Return to Eztli<br>
+The Forgotten Age - K'n-yan<br>
+The Forgotten Age - Yoth<br>
+Guardians of the Abyss - Egypt<br>
+Edge of the Earth - Fatal Mirage
 </details>
 
 <H2>Supplies</h2>
