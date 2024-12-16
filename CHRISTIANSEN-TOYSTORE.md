@@ -85,6 +85,7 @@ The directions to purchse the legos you need to make these specific minifigs are
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Amina-Zidane.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Darrell-Simmons.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Charlie-Kane.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Summoned-Servitor.png">
 
 <h2>10 The Feast of Hemlock Vale</h2>
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Wilson-Richards.png">
@@ -94,12 +95,12 @@ The directions to purchse the legos you need to make these specific minifigs are
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Hank-Samson.png">
 
 <h2>11 The Drowned City</h2>
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Agatha-Crane.png">
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Agatha-Crane.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Marion-Tavares.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Lucius-Galloway.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Agatha-Crane.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Michael-McGlen.png">
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Gloria-Goldberg-Alt.png">
-<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Michael-McGlen.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Gloria-Goldberg.png">
+<img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/George-Barnaby.png">
 
 <h2>Other Investigators</h2>
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Subject-5U-21.png">
