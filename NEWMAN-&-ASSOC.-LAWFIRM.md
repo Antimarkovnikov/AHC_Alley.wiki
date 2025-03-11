@@ -1,7 +1,7 @@
 ...from page 8 (Reference Cards). <p>
 &emsp;&emsp;&emsp;"Hello!" says an overly chipper voice from behind a large stack of books. "If you need help just look in one of the books there's DOZENS of them around.  Just be careful, if you try to look up a tricky question... then one book will say one thing, and the next book will say somthing else.  Here take this!"  A few reference cards are tossed over the stack of books.  You're unable to see who exactly who threw those cards but they tell you which books to look in to find what you need.<p>
 
-These reference cards can either be printed on regular Arkham sized player cards on MPC or at home using the Home Printing PDF.<p>
+These reference cards can either be printed on regular Arkham sized player cards or double sized cards on MPC or at home using the Home Printing PDFs.<p>
 
 <h2>Phase Order Timing</h2>
 <a href="https://github.com/Antimarkovnikov/AHC_Alley/tree/main/Reference%20Cards">
