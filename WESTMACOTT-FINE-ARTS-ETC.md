@@ -1,4 +1,4 @@
-...from Page 8 (Out of Play Area Cards).<p>
+...from Page 8 (Out of Play Area Cards and Other Artwork).<p>
 
 &emsp;&emsp;&emsp;Ruth sits behind the counter reading The Well of Loneliness. Behind her through a door you can see a studio in back filled with paintings. She doesn't look up while you browse the prints that are for sale up front.  There's a small door near the front that connects to the map store next door with a sign that says you can get a discount if you order from both stores.  On top of desk near the front is a selection of her work that you can browse through even if it's not for sale.
 
@@ -20,6 +20,12 @@ The Feast of Hemlock Vale - The Twisted Hollow - The Pursuit Area
 <a href="https://github.com/Antimarkovnikov/AHC_Alley/tree/main/Playmats">
 <img width="50%" src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Playmats/FHV_1_Small.png">
 <img width="50%" src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Playmats/FHV_2_Small.png"></a>
+
+<h2>Machinations Newspapers</h2>
+&emsp;&emsp;&emsp;These cards are designed to represent the announcements made in Machinations Through Time.  They are meant to be a phsyical thing to indicate that the event announced has happened and are the size of regular arkham cards. (11 Cards.)<p>
+
+<a href="https://github.com/Antimarkovnikov/AHC_Alley/tree/main/Newspapers"><Img width=200 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Newspapers/Machinations%2001%20Front.png"><Img width=200 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Newspapers/Machinations%20Back.png"></a>
+
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>Leave the store and return to the dark alley you just came from,<br>
