@@ -64,7 +64,7 @@ The directions to purchse the legos you need to make these specific minifigs are
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Dexter-Drake.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Silas-Marsh.png">
 
-<h2>Investigator Starer Decks</h2>
+<h2>2020 Investigator Starer Decks</h2>
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Nathaniel-Cho.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Harvey-Walters.png">
 <img width=120 src="https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/Photos/Winifred-Habbamock.png">
