@@ -1,4 +1,4 @@
-...from Page 8 (Lego investigators).<p>
+...from page 8 (Lego investigators).<p>
 
 &emsp;&emsp;&emsp;*As you enter the store, a Danish man comes up to you and asks a question in Danish.  Not knowing Danish, you smile and nod as he tries to explain how to make and buy the small toy models.  He gestures to the two cabinets that take up the majority of the space in the shop.  Next to them, you see directions handily written in English.  This might take a little bit to understand, but you think you have a bit of a grasp on how to approach it.*<p>
 
@@ -701,11 +701,11 @@ For the sets on this page with XML versions, it's easy to load them into BrickLi
 1. **Important**: Switch to the sub-section labeled "Upload BrickLink XML format".
 1. Select the Wanted List to which you want to add pieces (or make a new one).
 1. Copy to your clipboard any of the BrickLink XML strings from this page, then paste it into the textbox.
-1. Click "Proceed to verify items" to start reviewing the pieces you're importing. This is when you'd make any amount adjustments you need. If you get an error at this step, please report it to me ([Antimarkovnikov](discord.com/users/398989323501961226)) in Discord.
+1. Click "Proceed to verify items" to start reviewing the pieces you're importing. This is when you'd make any amount adjustments you need. If you get an error at this step, please report it to as an issue on this github.
 
 <!-- If you need help, here's a [screenshot TODO](https://github.com/Antimarkovnikov/AHC_Alley/blob/main/Lego/How-to-upload-XML-to-BrickLink.png) illustrating the above process. -->
 
-(Thank you to [mussah_](discordapp.com/users/189219428351737856) who helped me with the XML creation.)
+(Thank you to [mussah_](http://www.discordapp.com/users/189219428351737856) who helped me with the XML creation.)
 
 <hr width="25%">
 The investigators must decide:<br>
