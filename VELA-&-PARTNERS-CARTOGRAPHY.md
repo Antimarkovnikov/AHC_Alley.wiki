@@ -1,6 +1,6 @@
 ...from Page 8 (Location Maps & Supply Cards).<p>
 
-&emsp;&emsp;&emsp;With the ding of a bell you enter the store but you can barely hear anything with the angry grad student shouting at a stoic looking shop keeper. "WITH HOW MUCH THESE SUPPLIES COST I'M GOING TO RUN OUT OF FUNDING BEFORE I MAKE IT PAST BOSTON!", shouts the dishevled youth. You wisely side step them and look at the maps and supply cards that seem to be causing him so much consternation.
+<i>&emsp;&emsp;&emsp;With the ding of a bell you enter the store but you can barely hear anything with the angry grad student shouting at a stoic looking shop keeper. "WITH HOW MUCH THESE SUPPLIES COST I'M GOING TO RUN OUT OF FUNDING BEFORE I MAKE IT PAST BOSTON!", shouts the dishevled youth. You wisely side step them and look at the maps and supply cards that seem to be causing him so much consternation.</i>
 
 <h2>Location Maps</h2>
 &emsp;&emsp;&emsp;A display near the window has an overview of what all are avaliable.  It seems as though there's a discount if you purchase these with some of the fine art from the connected shop next door.  There is a note next to the maps that says it's probably best if you don't use them until you've been to the desitination they depict a few times. What an odd thing to write on a map.<p>
