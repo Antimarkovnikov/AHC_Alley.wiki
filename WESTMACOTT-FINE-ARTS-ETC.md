@@ -1,6 +1,6 @@
 ...from Page 8 (Out of Play Area Cards and Other Artwork).<p>
 
-&emsp;&emsp;&emsp;Ruth sits behind the counter reading The Well of Loneliness. Behind her through a door you can see a studio in back filled with paintings. She doesn't look up while you browse the prints that are for sale up front.  There's a small door near the front that connects to the map store next door with a sign that says you can get a discount if you order from both stores.  On top of desk near the front is a selection of her work that you can browse through even if it's not for sale.
+<i>&emsp;&emsp;&emsp;Ruth sits behind the counter reading The Well of Loneliness. Behind her through a door you can see a studio in back filled with paintings. She doesn't look up while you browse the prints that are for sale up front.  There's a small door near the front that connects to the map store next door with a sign that says you can get a discount if you order from both stores.  On top of desk near the front is a selection of her work that you can browse through even if it's not for sale.</i>
 
 <h2>Out of Play Area Cards</h2>
 &emsp;&emsp;&emsp;These large art cards are designed to represent the out of play areas included in several scenarios.  They are more intresesting place to set cards than just imagining a space to place them.  You can see some examples below.<p>
